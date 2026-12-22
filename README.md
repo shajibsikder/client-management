@@ -1,5 +1,5 @@
 
-# Client & Company Management System
+## Client & Company Management System
 
 A web-based business management application built with **PHP, CodeIgniter 3, and MySQL**. Designed to help companies organize client information, manage projects, track materials and inventory, maintain supplier records, monitor labor costs, and generate business reports through a centralized platform.
 

@@ -188,17 +188,6 @@ protoarch.sql
 
 Import this file into MySQL or MariaDB before running the application.
 
-## Developer
-
-**Md. Shajib Sikder**  
-Full-Stack Web Developer
-
-- **GitHub:** [github.com/shajibsikder](https://github.com/shajibsikder)
-- **LinkedIn:** [linkedin.com/in/shajibsikder](https://www.linkedin.com/in/shajibsikder/)
-- **Portfolio:** [tech.weekmotion.com](https://tech.weekmotion.com/)
-- **Facebook:** [facebook.com/shajibno1](https://www.facebook.com/shajibno1)
-- **Email:** shajibsikder11@gmail.com
-
 ## License
 
 This project is intended for educational and learning purposes. No specific open-source license has been assigned. Please contact the developer before redistributing or using the project commercially.

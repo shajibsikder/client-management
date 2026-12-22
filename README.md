@@ -88,7 +88,7 @@ client-management/
 │
 ├── uploads/
 │
-├── protoarch.sql
+├── claintmanage.sql
 ├── index.php
 └── .htaccess
 ```
@@ -129,7 +129,7 @@ C:\xampp\htdocs\client-management
 4. Import the following SQL file:
 
 ```text
-protoarch.sql
+claintmanage.sql
 ```
 
 #### 4. Configure Database Connection
@@ -183,7 +183,7 @@ The application should now be accessible in your local development environment.
 The project includes an SQL database file:
 
 ```text
-protoarch.sql
+claintmanage.sql
 ```
 
 Import this file into MySQL or MariaDB before running the application.

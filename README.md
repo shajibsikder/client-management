@@ -1,26 +1,109 @@
+
 # Client & Company Management System
 
-A web-based Client and Company Management System built with PHP (CodeIgniter 3), MySQL, HTML, CSS, and JavaScript. It helps companies manage clients, projects, materials, stock, suppliers, labor, expenses, and financial reports in one place.
+A web-based business management application built with **PHP, CodeIgniter 3, and MySQL**. Designed to help companies organize client information, manage projects, track materials and inventory, maintain supplier records, monitor labor costs, and generate business reports through a centralized platform.
 
 ## Key Features
 
-- **Client Management:** Add, edit, and track client profiles and records.
-- **Project Management:** Manage ongoing projects, timelines, and assignments.
-- **Material & Stock:** Track inventory, stock levels, and material usage.
-- **Supplier Management:** Manage supplier details and purchases.
-- **Labor & Expense Tracking:** Record labor costs and company expenses.
-- **Reports:** Generate and view business and financial reports.
+### Client Management
+- Add, update, view, and manage client information.
+- Maintain organized client records.
+- Track client-related business activities.
+
+### Project Management
+- Manage company projects and assignments.
+- Track project progress and timelines.
+- Maintain project-related information.
+
+### Material & Inventory Management
+- Manage materials and stock records.
+- Monitor available stock levels.
+- Track material usage for company projects.
+
+### Supplier Management
+- Maintain supplier information.
+- Manage supplier-related purchase records.
+- Organize supplier details.
+
+### Labor & Expense Management
+- Record labor costs and expenses.
+- Track project-related expenditures.
+- Maintain financial records.
+
+### Reports & Business Overview
+- Access business and financial reports.
+- Review project and expense information.
+- Monitor company operations.
 
 ## Technology Stack
 
 | Category | Technologies |
 |---|---|
-| Backend | PHP (CodeIgniter 3) |
+| Backend | PHP |
+| Framework | CodeIgniter 3 |
 | Database | MySQL / MariaDB |
+| Database Access | MySQLi / CodeIgniter Database Library |
 | Frontend | HTML5, CSS3, JavaScript |
-| Development Environment | XAMPP / Apache / MySQL |
+| Development Environment | XAMPP, Apache, MySQL |
+| Database Management | phpMyAdmin |
+
+## Application Architecture
+
+This project uses the **CodeIgniter 3 MVC (Model-View-Controller) architecture** to organize application functionality.
+
+- **Models:** Handle database operations and business data.
+- **Views:** Manage application pages and user interfaces.
+- **Controllers:** Process requests and coordinate application logic.
+- **Configuration:** Stores application and database settings.
+
+## Project Structure
+
+```text
+client-management/
+│
+├── application/
+│   ├── config/
+│   │   ├── config.php
+│   │   ├── database.php
+│   │   ├── autoload.php
+│   │   └── routes.php
+│   │
+│   ├── controllers/
+│   │
+│   ├── models/
+│   │
+│   ├── views/
+│   │
+│   ├── helpers/
+│   │
+│   ├── libraries/
+│   │
+│   ├── hooks/
+│   │
+│   └── core/
+│
+├── system/
+│
+├── assets/
+│
+├── uploads/
+│
+├── protoarch.sql
+├── index.php
+└── .htaccess
+```
+
+> This is a representative CodeIgniter 3 directory layout. Refer to the actual repository files for the exact project structure.
 
 ## Installation & Setup
+
+### Prerequisites
+
+- PHP compatible with CodeIgniter 3.
+- MySQL or MariaDB.
+- Apache Web Server.
+- XAMPP, WAMP, or another compatible PHP environment.
+- phpMyAdmin.
 
 ### 1. Clone the Repository
 
@@ -30,20 +113,80 @@ git clone https://github.com/shajibsikder/client-management.git
 
 ### 2. Move the Project
 
-Place the project folder inside your web server's document root (`htdocs` or `public_html`).
+Place the project folder inside your web server's document root.
+
+For XAMPP:
+
+```text
+C:\xampp\htdocs\client-management
+```
 
 ### 3. Create the Database
 
-- Open phpMyAdmin and create a new MySQL database.
-- Import `protoarch.sql` into the database.
+1. Start Apache and MySQL.
+2. Open phpMyAdmin.
+3. Create a new MySQL database.
+4. Import the following SQL file:
+
+```text
+protoarch.sql
+```
 
 ### 4. Configure Database Connection
 
-Open `application/config/database.php` and update `hostname`, `username`, `password`, and `database` for your environment.
+Open:
 
-### 5. Run the Application
+```text
+application/config/database.php
+```
 
-Start Apache and MySQL, then open `http://localhost/client-management/` in your browser.
+Update the database settings according to your local environment.
+
+```php
+$db['default'] = array(
+    'hostname' => 'localhost',
+    'username' => 'root',
+    'password' => '',
+    'database' => 'your_database_name',
+    'dbdriver' => 'mysqli'
+);
+```
+
+> Update the existing configuration rather than replacing the entire file. Keep the other CodeIgniter database settings intact.
+
+### 5. Configure Base URL
+
+Open:
+
+```text
+application/config/config.php
+```
+
+Set the base URL according to your local project location.
+
+```php
+$config['base_url'] = 'http://localhost/client-management/';
+```
+
+### 6. Run the Application
+
+Start Apache and MySQL, then visit:
+
+```text
+http://localhost/client-management/
+```
+
+The application should now be accessible in your local development environment.
+
+## Database
+
+The project includes an SQL database file:
+
+```text
+protoarch.sql
+```
+
+Import this file into MySQL or MariaDB before running the application.
 
 ## Developer
 
@@ -58,4 +201,4 @@ Full-Stack Web Developer
 
 ## License
 
-This project is intended for educational and learning purposes. Please contact the developer before redistributing or using it commercially.
+This project is intended for educational and learning purposes. No specific open-source license has been assigned. Please contact the developer before redistributing or using the project commercially.

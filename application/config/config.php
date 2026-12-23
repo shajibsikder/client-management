@@ -1,7 +1,7 @@
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
-$config['base_url'] = 'https://cloud.azureavs.com/crm';
+$config['base_url'] = 'https://example.com';
 
 $config['index_page'] = '';
 
